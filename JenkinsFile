@@ -1,7 +1,12 @@
 pipeline {
     agent any
 
-    stages {    
+    stages {  
+        stage('Clone Code') {
+            steps {
+                git 'https://github.com/DharunKarthikeyan/Demo-Jenkins-project1'
+            }
+        }  
         stage('Build') {
             steps {
                 echo 'Building Website...'
